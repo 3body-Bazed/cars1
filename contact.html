@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Car Zone</title>
+    <link rel="stylesheet" href="contact-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fas fa-car"></i>
+                Car Zone
+            </div>
+            <ul>
+                <li><a href="../homepage/index.html">Home</a></li>
+                <li><a href="../offer/offers.html">Offers</a></li>
+                <li><a href="../contact/contact.html">Contact</a></li>
+                <li><a href="../login/login.html">Login</a></li>
+                <li><a href="../car-details/car-details.html">Car details</a></li>
+                <li><a href="../book/book.html">Book Car</a></li>
+                <li><a href="../cars/cars.html">Cars</a></li>
+                <li><a href="../car-project/compare.html">Compare</a></li>
+            </ul>
+            <button onclick="dark()" class="dark-btn">
+                <i class="fas fa-moon"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="map-section">
+            <h2>Visit Our Branches - Cairo</h2>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d13879.999999999998!2d31.235712!3d30.0444197!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583f4e4e4e4e4e%3A0x8f8f8f8f8f8f8f8f!2z2KfZhNix2Yc!5e0!3m2!1sen!2seg!4v1700000000000!5m2!1sen!2seg"
+                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+
+        <section class="contact-info">
+            <h2>Contact Information</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <h3>Phone</h3>
+                    <p>01113344556</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>info@carzone.com</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <h3>Working Hours</h3>
+                    <p>9 AM - 10 PM</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>Send Us a Message</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                    <span class="error" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="phone" placeholder="Phone Number" required>
+                    <span class="error" id="phoneError"></span>
+                </div>
+                <div class="form-group">
+                    <select id="type" required>
+                        <option value="">Message Type</option>
+                        <option value="shakwa">Complaint</option>
+                        <option value="iqt">Suggestion</option>
+                        <option value="taq">Review</option>
+                    </select>
+                    <span class="error" id="typeError"></span>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" placeholder="Your Message..." rows="5" required></textarea>
+                    <span class="error" id="messageError"></span>
+                </div>
+                <button type="submit">Send <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </section>
+
+        <section class="social-section">
+            <h2>Follow Us</h2>
+            <div class="social-links">
+                <a href="https://wa.me/201113344556" class="whatsapp" target="_blank"><i
+                        class="fab fa-whatsapp"></i></a>
+                <a href="https://instagram.com/carzone" class="instagram" target="_blank"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="https://twitter.com/carzone" class="twitter" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://snapchat.com/add/carzone" class="snapchat" target="_blank"><i
+                        class="fab fa-snapchat-ghost"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Car Zone - All Rights Reserved</p>
+    </footer>
+
+    <script src="contact-script.js"></script>
+    <script src="../book/theme.js"></script>
+</body>
+
+</html>
